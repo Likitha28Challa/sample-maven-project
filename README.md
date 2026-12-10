@@ -1,3 +1,4 @@
+Testing Jenkins Poll SCM automation.
 simple-java-maven-app 
 maven
 This repository is for the
