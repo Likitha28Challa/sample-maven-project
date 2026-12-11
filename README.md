@@ -1,4 +1,4 @@
-Testing Jenkins Poll SCM automation.
+Testing GitHub webhook integration with Jenkins.
 simple-java-maven-app 
 maven
 This repository is for the
